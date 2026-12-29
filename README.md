@@ -11,7 +11,7 @@ This is a lightweight, concurrent safety background process.
 1. Clone this repository directly onto your local VEX workspace:
 
    ```
-   clone https://github.com/iiIfeiithetechnerd/Override-code.git
+   git clone https://github.com/iiIfeiithetechnerd/Override-code.git
    ```
    
 3. Open the project folder in **VEXcode V5** or **VS Code with the VEX Extension**.
